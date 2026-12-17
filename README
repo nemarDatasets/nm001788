@@ -1,0 +1,24 @@
+# Hybrid Tibialis Dataset (Mamidanna et al., 2025)
+
+This dataset was converted from the upstream source [10.7910/dvn/yhtgga](https://doi.org/10.7910/dvn/yhtgga) (Version 1.0).
+
+- **License:** CC-BY-4.0
+- **Recording hours (header-measured):** 0.1122 h
+- **Subjects:** 12
+- **Task:** hybridtibialisdatase
+- **Modality:** eeg
+
+## Ethics
+
+exempt: no human-identifying ethics approval found in source record; deidentified public data withivable research exemption documented in source description.
+
+## Conversion
+
+Native neurophysiological files and/or documented waveform arrays ([n_channels, n_samples] with fs and physical units) were unpacked from archives and converted to BrainVision (.vhdr/.vmrk/.eeg). Original archives were removed after conversion. Sampling frequency and channel units were verified from headers/sidecars.
+
+## Source
+
+- DOI: 10.7910/dvn/yhtgga
+- URL: https://doi.org/10.7910/dvn/yhtgga
+- Version: 1.0
+

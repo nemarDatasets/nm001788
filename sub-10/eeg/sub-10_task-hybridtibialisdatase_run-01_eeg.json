@@ -1,0 +1,8 @@
+{
+  "SamplingFrequency": 2048.0,
+  "EEGChannelCount": 128,
+  "TaskName": "hybridtibialisdatase",
+  "PowerLineFrequency": 50,
+  "EEGReference": "n/a",
+  "SoftwareFilters": "n/a"
+}

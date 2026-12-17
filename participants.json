@@ -1,0 +1,11 @@
+{
+  "participant_id": {
+    "Description": "Participant ID"
+  },
+  "age": {
+    "Description": "Age"
+  },
+  "sex": {
+    "Description": "Sex"
+  }
+}
