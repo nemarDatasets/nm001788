@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Hybrid Tibialis Dataset (Mamidanna et al., 2025)",
-  "description": "A derivative dataset of 12 hybrid surface EMG examples of isometric tibialis anterior contractions from the MUniverse benchmark. Each example combines simulated motor-unit spike trains with experimentally measured motor-unit action potentials extracted from 256-channel recordings. Data are provided as 128-channel BDF files sampled at 2,048 Hz, and the examples represent generated contractions rather than individual participants.",
-  "methods_description": "Motor-unit action potentials (1,031) were extracted from 256-channel surface EMG recordings of eight participants. Selected waveforms were sampled and convolved with simulated spike trains, with movement profile, effort and noise varied across simulations. The first 128 channels of each of 12 signals were retained. They were encoded as 24-bit BDF at 2,048 Hz in microvolts after the amplitude scaling of an earlier BrainVision conversion was corrected.",
+  "description": "A derivative dataset of 12 hybrid surface EMG examples of isometric tibialis anterior contractions from the MUniverse benchmark. Each example combines simulated motor-unit spike trains with experimentally measured motor-unit action potentials extracted from high-density recordings. The signals are 128-channel EMG at 2048 Hz, converted to 24-bit BDF. They support benchmarking of motor unit decomposition methods.",
+  "methods_description": "Motor-unit action potentials (1,031) were extracted from 256-channel surface EMG recordings of eight participants. Selected waveforms were sampled and convolved with generated spike trains, with movement profile, effort and noise varied across simulations. The first 128 channels of each of 12 signals were retained, and the signals were re-encoded as 24-bit BDF in microvolts.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -18,6 +18,11 @@
   },
   "keywords": [
     {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
       "term": "EMG"
     },
     {
@@ -31,11 +36,6 @@
     },
     {
       "term": "isometric contraction"
-    },
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
       "term": "benchmark"
@@ -74,7 +74,7 @@
     "emg"
   ],
   "sizes": [
-    "404 MB (26 files)"
+    "708 MB (38 files)"
   ],
   "formats": [
     ".bdf",
@@ -87,5 +87,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "57d49fd27e60a717a7aa46889217860fe07becdddf2e484d8a89b373a52b7a0f"
+  "source_hash": "d1a9005c0b5fe04ae0977a1612d6efca6293f9e3ae9cf391e812c9b5d4b27120"
 }
