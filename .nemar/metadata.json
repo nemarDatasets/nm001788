@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Hybrid Tibialis Dataset (Mamidanna et al., 2025)",
-  "description": "A BIDS derivative containing 12 hybrid surface EMG examples of isometric tibialis anterior contractions from the MUniverse benchmark. Each example combines simulated motor-unit spike trains with experimentally measured motor-unit action potentials from 256-channel recordings. The signals are provided as 128-channel, 2048 Hz BDF files in microvolts, converted from an earlier BrainVision subset.",
-  "methods_description": "Hybrid EMG was synthesized by convolving motor-unit action potentials, sampled from a library of 1,031 waveforms extracted from experimental recordings of eight participants, with simulated spike trains. Movement profile, effort and noise varied across simulations. The first 128 channels of 12 signals were retained, sampled at 2048 Hz, rescaled to microvolts and encoded as 24-bit BDF.",
+  "description": "This derivative dataset provides 12 hybrid surface EMG examples of isometric tibialis anterior contractions from the MUniverse benchmark. Each example combines simulated motor-unit spike trains with experimentally measured motor-unit action potentials extracted from 256-channel recordings. The signals are stored as 128-channel BDF files sampled at 2048 Hz, with microvolt scaling recovered from an earlier BrainVision conversion.",
+  "methods_description": "Hybrid EMG was synthesized by convolving motor-unit action potentials, sampled from a library of 1,031 waveforms extracted from high-density surface EMG of eight participants, with simulated spike trains. Movement profile, effort and noise varied across simulations. The earlier BrainVision subset was rescaled to microvolts and encoded as 24-bit BDF at 2048 Hz with 128 channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -18,12 +18,12 @@
   },
   "keywords": [
     {
+      "term": "EMG"
+    },
+    {
       "term": "Electromyography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "surface EMG"
     },
     {
       "term": "motor unit decomposition"
@@ -33,6 +33,9 @@
     },
     {
       "term": "tibialis anterior"
+    },
+    {
+      "term": "high-density surface EMG"
     },
     {
       "term": "benchmark"
@@ -76,7 +79,7 @@
     "emg"
   ],
   "sizes": [
-    "708 MB (38 files)"
+    "707 MB (37 files)"
   ],
   "formats": [
     ".bdf",
@@ -89,5 +92,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "74a236d829fc206657bb567dfd95a9270c96ac263fbabcfca1a7d39ca2d087bd"
+  "source_hash": "57ab982cb4ae8ad70bdf4ef1fd897ea2bf4abbc29c90fcf881214428f1a5019c"
 }
