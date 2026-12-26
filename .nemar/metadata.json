@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Hybrid Tibialis Dataset (Mamidanna et al., 2025)",
+  "description": "A derivative dataset of 12 hybrid surface EMG examples of isometric tibialis anterior contractions from the MUniverse benchmark. Each example combines simulated motor-unit spike trains with experimentally measured motor-unit action potentials extracted from 256-channel recordings. Data are provided as 128-channel BDF files sampled at 2,048 Hz, and the examples represent generated contractions rather than individual participants.",
+  "methods_description": "Motor-unit action potentials (1,031) were extracted from 256-channel surface EMG recordings of eight participants. Selected waveforms were sampled and convolved with simulated spike trains, with movement profile, effort and noise varied across simulations. The first 128 channels of each of 12 signals were retained. They were encoded as 24-bit BDF at 2,048 Hz in microvolts after the amplitude scaling of an earlier BrainVision conversion was corrected.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Mamidanna, Pranav": {
       "orcid": "0000-0002-2095-3314",
@@ -11,6 +16,31 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "hybrid simulation"
+    },
+    {
+      "term": "motor unit decomposition"
+    },
+    {
+      "term": "tibialis anterior"
+    },
+    {
+      "term": "isometric contraction"
+    },
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "benchmark"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.7910/dvn/yhtgga",
@@ -26,43 +56,36 @@
       "identifier": "https://nemar.org/dataset/nm001788",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.52202/085713-5020",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.7554/eLife.97085.3",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
-  "title": "Hybrid Tibialis Dataset (Mamidanna et al., 2025)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
   "modalities": [
-    "eeg"
+    "emg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "404 MB (26 files)"
   ],
   "formats": [
+    ".bdf",
     ".eeg",
     ".html",
     ".json",
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "A BIDS-formatted conversion of the Hybrid Tibialis Dataset (Mamidanna et al., 2025), an open-access neurophysiology dataset originally deposited in Harvard Dataverse. It includes recordings from 12 subjects, about 0.11 hours in total, converted to BrainVision format and annotated with a single task. The dataset is distributed under CC-BY-4.0.",
-  "methods_description": "Native neurophysiological files and waveform arrays were unpacked from the source archives and converted to BrainVision format (.vhdr/.vmrk/.eeg). Sampling frequencies and channel units were checked against headers and sidecar files.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "tibialis anterior"
-    },
-    {
-      "term": "neurophysiology"
-    },
-    {
-      "term": "open data"
-    }
-  ],
-  "source_hash": "b2824ae14f09fd1650eb9029b08f4fb03b771670cfabbf92a9d379e2056a5229"
+  "source_hash": "57d49fd27e60a717a7aa46889217860fe07becdddf2e484d8a89b373a52b7a0f"
 }
