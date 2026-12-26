@@ -2,7 +2,7 @@
   "Name": "Hybrid Tibialis Dataset (Mamidanna et al., 2025)",
   "BIDSVersion": "1.11.1",
   "DatasetType": "derivative",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "License": "CC-BY-4.0",
   "Authors": [
     "Mamidanna, Pranav"
@@ -26,9 +26,10 @@
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.52202/085713-5020",
-    "https://doi.org/10.7554/eLife.97085.3"
+    "https://doi.org/10.7554/eLife.97085.3",
+    "https://doi.org/10.7554/eLife.97085"
   ],
   "EthicsApprovals": [
-    "All original experiments (whose datasets we repurpose) were conducted with informed consent, approved by an IRB, and complied with the Declaration of Helsinki."
+    "The study was reviewed and approved by Imperial College London (Study 18IC4685) and Comité de Protection des Personnes Ouest III (Study 23.00453.000166) and followed the standards of the declaration of Helsinki. Participants provided their informed written consent before starting the experimental session."
   ]
 }
