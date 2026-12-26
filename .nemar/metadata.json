@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Hybrid Tibialis Dataset (Mamidanna et al., 2025)",
-  "description": "A derivative dataset of 12 hybrid surface EMG examples of isometric tibialis anterior contractions from the MUniverse benchmark. Each example combines simulated motor-unit spike trains with experimentally measured motor-unit action potentials extracted from high-density recordings. The signals are 128-channel EMG at 2048 Hz, converted to 24-bit BDF. They support benchmarking of motor unit decomposition methods.",
-  "methods_description": "Motor-unit action potentials (1,031) were extracted from 256-channel surface EMG recordings of eight participants. Selected waveforms were sampled and convolved with generated spike trains, with movement profile, effort and noise varied across simulations. The first 128 channels of each of 12 signals were retained, and the signals were re-encoded as 24-bit BDF in microvolts.",
+  "description": "A derivative dataset of 12 hybrid surface EMG examples of isometric tibialis anterior contractions from the MUniverse benchmark. Each example combines simulated motor-unit spike trains with experimentally measured motor-unit action potentials extracted from high-density recordings. Each example has 128 channels sampled at 2048 Hz and is stored as 24-bit BDF. The data are intended for benchmarking motor unit decomposition.",
+  "methods_description": "Motor-unit action potentials (1,031) were extracted from 256-channel surface EMG recordings of eight participants. Selected waveforms were sampled and convolved with generated spike trains, with movement profile, effort and noise varying across simulations. The earlier BrainVision conversion was recovered to microvolt scale and re-encoded as 24-bit BDF, keeping the first 128 channels at 2048 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -26,10 +26,10 @@
       "term": "EMG"
     },
     {
-      "term": "hybrid simulation"
+      "term": "motor unit decomposition"
     },
     {
-      "term": "motor unit decomposition"
+      "term": "hybrid simulation"
     },
     {
       "term": "tibialis anterior"
@@ -87,5 +87,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "d1a9005c0b5fe04ae0977a1612d6efca6293f9e3ae9cf391e812c9b5d4b27120"
+  "source_hash": "4f53adc736bc2df8d927551ba1d9cd51a3cdbc0297142ceaffdb541232c00450"
 }
