@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Hybrid Tibialis Dataset (Mamidanna et al., 2025)",
-  "description": "A derivative dataset of 12 hybrid surface EMG examples of isometric tibialis anterior contractions from the MUniverse benchmark. Each example combines simulated motor-unit spike trains with experimentally measured motor-unit action potentials extracted from high-density recordings. Each example has 128 channels sampled at 2048 Hz and is stored as 24-bit BDF. The data are intended for benchmarking motor unit decomposition.",
-  "methods_description": "Motor-unit action potentials (1,031) were extracted from 256-channel surface EMG recordings of eight participants. Selected waveforms were sampled and convolved with generated spike trains, with movement profile, effort and noise varying across simulations. The earlier BrainVision conversion was recovered to microvolt scale and re-encoded as 24-bit BDF, keeping the first 128 channels at 2048 Hz.",
+  "description": "A BIDS derivative containing 12 hybrid surface EMG examples of isometric tibialis anterior contractions from the MUniverse benchmark. Each example combines simulated motor-unit spike trains with experimentally measured motor-unit action potentials from 256-channel recordings. The signals are provided as 128-channel, 2048 Hz BDF files in microvolts, converted from an earlier BrainVision subset.",
+  "methods_description": "Hybrid EMG was synthesized by convolving motor-unit action potentials, sampled from a library of 1,031 waveforms extracted from experimental recordings of eight participants, with simulated spike trains. Movement profile, effort and noise varied across simulations. The first 128 channels of 12 signals were retained, sampled at 2048 Hz, rescaled to microvolts and encoded as 24-bit BDF.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -23,7 +23,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "EMG"
+      "term": "surface EMG"
     },
     {
       "term": "motor unit decomposition"
@@ -33,9 +33,6 @@
     },
     {
       "term": "tibialis anterior"
-    },
-    {
-      "term": "isometric contraction"
     },
     {
       "term": "benchmark"
@@ -66,6 +63,11 @@
       "identifier": "10.7554/eLife.97085.3",
       "identifier_type": "DOI",
       "relation_type": "References"
+    },
+    {
+      "identifier": "10.7554/eLife.97085",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -87,5 +89,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "4f53adc736bc2df8d927551ba1d9cd51a3cdbc0297142ceaffdb541232c00450"
+  "source_hash": "74a236d829fc206657bb567dfd95a9270c96ac263fbabcfca1a7d39ca2d087bd"
 }
