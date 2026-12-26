@@ -2,12 +2,20 @@
   "Name": "Hybrid Tibialis Dataset (Mamidanna et al., 2025)",
   "BIDSVersion": "1.11.1",
   "DatasetType": "derivative",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "License": "CC-BY-4.0",
-  "Authors": ["Mamidanna, Pranav"],
+  "Authors": [
+    "Mamidanna, Pranav"
+  ],
   "GeneratedBy": [
-    {"Name": "MUniverse", "Description": "Hybrid EMG synthesis with experimental motor-unit action potentials and simulated spike trains."},
-    {"Name": "BIDS EMG conversion", "Description": "Recovery of microvolt scale from the existing BrainVision subset and encoding as 24-bit BDF."}
+    {
+      "Name": "MUniverse",
+      "Description": "Hybrid EMG synthesis with experimental motor-unit action potentials and simulated spike trains."
+    },
+    {
+      "Name": "BIDS EMG conversion",
+      "Description": "Recovery of microvolt scale from the existing BrainVision subset and encoding as 24-bit BDF."
+    }
   ],
   "SourceDatasets": [
     {

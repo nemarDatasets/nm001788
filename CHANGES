@@ -1,3 +1,6 @@
+1.0.2 2026-12-26
+	- Documented 2048 Hz sampling frequency and absence of *_events.tsv tables in README.md.
+
 1.0.1	2026-12-26
   - Represent the hybrid contractions as BIDS EMG, correct amplitude scaling and retain the earlier BrainVision files in sourcedata.
   - Document the subset, simulation method, experimental source and consent. Update the license text and EMG quality report.

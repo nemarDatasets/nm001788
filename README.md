@@ -27,3 +27,11 @@ The 12 BrainVision triplets in `sourcedata/` preserve the earlier conversion for
 The MUniverse authors state in their NeurIPS checklist, item 15 (institutional review board approvals), that the following applies to the original experiments from which the waveform library was drawn.
 
 > All original experiments (whose datasets we repurpose) were conducted with informed consent, approved by an IRB, and complied with the Declaration of Helsinki.
+
+## Sampling Rate
+
+All EMG recordings have a sampling frequency of **2048 Hz**.
+
+## Events
+
+This dataset contains no `*_events.tsv` tables because the upstream release provides continuous isometric contraction recordings without discrete event-marker files.
