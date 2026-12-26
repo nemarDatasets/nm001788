@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001788-blue)](https://doi.org/10.82901/nemar.nm001788)
+
 # Hybrid Tibialis Dataset (Mamidanna et al., 2025)
 
 This derivative contains 12 hybrid surface EMG examples of isometric tibialis anterior contractions from the MUniverse benchmark. Each example combines simulated motor-unit spike trains with experimentally measured motor-unit action potentials. The examples represent generated contractions, not individual people.
