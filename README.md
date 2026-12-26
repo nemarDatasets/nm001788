@@ -34,4 +34,4 @@ All EMG recordings have a sampling frequency of **2048 Hz**.
 
 ## Events
 
-This dataset contains no `*_events.tsv` tables because the upstream release provides continuous isometric contraction recordings without discrete event-marker files.
+This dataset contains no event tables because the upstream release provides continuous isometric contraction recordings without discrete event-marker files.
