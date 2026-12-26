@@ -1,11 +1,5 @@
 {
   "participant_id": {
-    "Description": "Participant ID"
-  },
-  "age": {
-    "Description": "Age"
-  },
-  "sex": {
-    "Description": "Sex"
+    "Description": "Identifier for one generated benchmark example. Each example represents a simulated contraction and has no individual donor assignment."
   }
 }

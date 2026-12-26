@@ -1,0 +1,5 @@
+* annex.largefiles=nothing
+*.bdf annex.largefiles=anything
+*.eeg annex.largefiles=anything
+*.vhdr annex.largefiles=anything
+derivatives/neuralreport/** annex.largefiles=nothing

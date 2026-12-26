@@ -1,2 +1,6 @@
-1.0.0 2026-12-17
-  - Initial BIDS conversion from 10.7910/dvn/yhtgga (stg-w7-s4).
+1.0.1	2026-12-26
+  - Represent the hybrid contractions as BIDS EMG, correct amplitude scaling and retain the earlier BrainVision files in sourcedata.
+  - Document the subset, simulation method, experimental source and consent. Update the license text and EMG quality report.
+
+1.0.0	2026-12-17
+  - Initial BIDS conversion from 10.7910/DVN/YHTGGA.

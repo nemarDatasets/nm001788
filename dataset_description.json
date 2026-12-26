@@ -1,24 +1,26 @@
 {
   "Name": "Hybrid Tibialis Dataset (Mamidanna et al., 2025)",
-  "BIDSVersion": "1.9.0",
-  "DatasetType": "raw",
-  "Version": "1.0.0",
+  "BIDSVersion": "1.11.1",
+  "DatasetType": "derivative",
+  "Version": "1.0.1",
   "License": "CC-BY-4.0",
-  "Authors": [
-    "Mamidanna, Pranav"
-  ],
-  "ReferencesAndLinks": [
-    "https://doi.org/10.7910/dvn/yhtgga"
+  "Authors": ["Mamidanna, Pranav"],
+  "GeneratedBy": [
+    {"Name": "MUniverse", "Description": "Hybrid EMG synthesis with experimental motor-unit action potentials and simulated spike trains."},
+    {"Name": "BIDS EMG conversion", "Description": "Recovery of microvolt scale from the existing BrainVision subset and encoding as 24-bit BDF."}
   ],
   "SourceDatasets": [
     {
-      "URL": "https://doi.org/10.7910/dvn/yhtgga",
-      "Version": "1.0",
-      "DOI": "10.7910/dvn/yhtgga"
+      "URL": "https://doi.org/10.7910/DVN/YHTGGA",
+      "DOI": "10.7910/DVN/YHTGGA",
+      "Version": "1.0"
     }
   ],
-  "Acknowledgements": "Source: 10.7910/dvn/yhtgga via https://doi.org/10.7910/dvn/yhtgga",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.52202/085713-5020",
+    "https://doi.org/10.7554/eLife.97085.3"
+  ],
   "EthicsApprovals": [
-    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+    "All original experiments (whose datasets we repurpose) were conducted with informed consent, approved by an IRB, and complied with the Declaration of Helsinki."
   ]
 }

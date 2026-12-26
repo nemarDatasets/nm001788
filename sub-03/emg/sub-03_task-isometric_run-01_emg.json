@@ -1,0 +1,14 @@
+{
+  "TaskName": "isometric",
+  "TaskDescription": "Hybrid simulation of an isometric tibialis anterior contraction.",
+  "SamplingFrequency": 2048,
+  "PowerLineFrequency": "n/a",
+  "EMGChannelCount": 128,
+  "Manufacturer": "n/a",
+  "RecordingType": "continuous",
+  "RecordingDuration": 22.0,
+  "SoftwareFilters": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Generated channels based on a tibialis anterior motor-unit potential library. Only the first 128 channels are retained. Individual electrode positions are unavailable.",
+  "EMGReference": "No physical reference during synthesis. The source waveforms used an ankle reference."
+}
